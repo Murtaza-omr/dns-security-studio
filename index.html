@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>استوديو أمن DNS الحي | DNS Security Studio — المبرمج مرتضى</title>
-<meta name="description" content="Live DNSSEC, CAA, DANE/TLSA and HTTPS record audit via DNS-over-HTTPS. By Programmer Mortada.">
+<title>استوديو أمن DNS الحي | DNS Security Studio — المطور مرتضى</title>
+<meta name="description" content="Live DNSSEC, CAA, DANE/TLSA and HTTPS record audit via DNS-over-HTTPS. By Developer Mortada.">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:radial-gradient(1000px 600px at 85% -10%,#0ea5e955,transparent),radial-gradient(900px 500px at 0% 110%,#a855f755,transparent),#070b1a;color:#eef2ff;min-height:100vh}
 a{color:#7dd3fc}.wrap{max-width:1180px;margin:auto;padding:18px 16px 90px}
@@ -39,7 +39,7 @@ table{width:100%;min-width:520px;border-collapse:collapse;font-size:13px}td,th{p
 </style></head><body><div class="wrap">
 <header><div class="logo">
 <svg class="shield" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs><path d="M32 3 54 11v18c0 15-9 26-22 32C19 55 10 44 10 29V11Z" fill="url(#g)"/><path d="m21 32 8 8 15-16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
-<div><h1 data-i="title"></h1><div class="sub"><span data-i="sub"></span> · <span class="credit">المبرمج مرتضى / Programmer Mortada</span></div></div></div>
+<div><h1 data-i="title"></h1><div class="sub"><span data-i="sub"></span> · <span class="credit">المطور مرتضى / Developer Mortada</span></div></div></div>
 <button class="ghost" id="langBtn">English</button></header>
 <section class="card"><h2 data-i="scanT"></h2>
 <div class="scan"><input id="domain" aria-label="Domain" placeholder="example.com" autocomplete="off" spellcheck="false"><button id="scanBtn" data-i="scan"></button></div>
@@ -69,7 +69,7 @@ table{width:100%;min-width:520px;border-collapse:collapse;font-size:13px}td,th{p
 <footer><div data-i="contact"></div>
 Instagram <a href="https://instagram.com/hd34" target="_blank" rel="noopener">@hd34</a> ·
 <a href="tel:+17633422732" dir="ltr">+17633422732</a> · <a href="tel:+447576061496" dir="ltr">+447576061496</a>
-<div>المبرمج مرتضى / Programmer Mortada</div></footer></div>
+<div>المطور مرتضى / Developer Mortada</div></footer></div>
 <button id="sab" aria-label="Sabouna AI" aria-expanded="false"><span class="eye e1"></span><span class="eye e2"></span></button>
 <div id="panel" role="region" aria-label="Sabouna AI"><div style="padding:13px 16px;font-weight:800;background:#e11d4833">🔴 صابونة AI / Sabouna AI</div>
 <div id="msgs" aria-live="polite"></div><div class="quick" id="quick"></div>
@@ -186,10 +186,10 @@ $("quick").innerHTML="";qs.forEach(q=>{const b=document.createElement("button");
 let histChat=[];
 async function ask(q){q=(q||$("q").value).trim();if(!q)return;$("q").value="";addMsg(q,true);
 const s=q.toLowerCase();let local=null;
-if(/مشروع|project|what is this/.test(s))local=lang==="ar"?"استوديو أمن DNS الحي يفحص نطاقاً فعلياً عبر DNS-over-HTTPS: DNSSEC وCAA وDANE/TLSA وسجلات HTTPS ومرونة خوادم الأسماء وIPv6، ويحسب درجة من 100 مع كل السجلات الحقيقية. صُنع بواسطة المبرمج مرتضى.":"DNS Security Studio audits a real domain via DNS-over-HTTPS: DNSSEC, CAA, DANE/TLSA, HTTPS records, nameserver resilience and IPv6, scoring it /100 with all real records. Made by Programmer Mortada.";
+if(/مشروع|project|what is this/.test(s))local=lang==="ar"?"استوديو أمن DNS الحي يفحص نطاقاً فعلياً عبر DNS-over-HTTPS: DNSSEC وCAA وDANE/TLSA وسجلات HTTPS ومرونة خوادم الأسماء وIPv6، ويحسب درجة من 100 مع كل السجلات الحقيقية. صُنع بواسطة المطور مرتضى.":"DNS Security Studio audits a real domain via DNS-over-HTTPS: DNSSEC, CAA, DANE/TLSA, HTTPS records, nameserver resilience and IPv6, scoring it /100 with all real records. Made by Developer Mortada.";
 else if(/نتيج|فحصي|درج|result|score|scan/.test(s))local=last?(lang==="ar"?`نتيجة ${last.domain}: ${last.score}/100 (${grade(last.score)})، ${last.recs.length} سجلاً، ${last.finds.filter(f=>f.sev!=="ok").length} تحذيراً. أهم توصية: ${(last.finds.find(f=>f.sev==="bad")||last.finds.find(f=>f.sev!=="ok"))?.ar||"لا تحذيرات 🎉"}`:`${last.domain}: ${last.score}/100 (${grade(last.score)}), ${last.recs.length} records, ${last.finds.filter(f=>f.sev!=="ok").length} warnings. Top tip: ${(last.finds.find(f=>f.sev==="bad")||last.finds.find(f=>f.sev!=="ok"))?.en||"none 🎉"}`):(lang==="ar"?"لم تفحص نطاقاً بعد — اكتب نطاقاً واضغط «افحص الآن».":"You haven't scanned yet — enter a domain and press Scan now.");
 else if(/dnssec/.test(s))local=lang==="ar"?"DNSSEC يوقّع سجلات DNS تشفيرياً (DNSKEY في نطاقك وDS لدى المسجّل) حتى يتحقق المحلّل أن الرد حقيقي ولم يُنتحل.":"DNSSEC cryptographically signs DNS records (DNSKEY in your zone, DS at the registrar) so resolvers can verify answers are genuine, not spoofed.";
-else if(/من صنع|من طور|who made|who built|maker/.test(s))local=lang==="ar"?"صُنعت بواسطة المبرمج مرتضى، وأنا صابونة AI 🔴":"I was made by Programmer Mortada, and I am Sabouna AI 🔴";
+else if(/من صنع|من طور|who made|who built|maker/.test(s))local=lang==="ar"?"صُنعت بواسطة المطور مرتضى، وأنا صابونة AI 🔴":"I was made by Developer Mortada, and I am Sabouna AI 🔴";
 else if(/dane|tlsa/.test(s))local=lang==="ar"?"DANE يربط شهادة TLS بسجل TLSA في DNS (على _443._tcp) ويحتاج DNSSEC ليكون موثوقاً.":"DANE binds the TLS certificate to a TLSA record in DNS (on _443._tcp) and needs DNSSEC to be trustworthy.";
 else if(/\bcaa\b/.test(s))local=lang==="ar"?"سجل CAA يقيّد جهات الشهادات المسموح لها بإصدار شهادات TLS لنطاقك. استخدم المنشئ أسفل الصفحة.":"A CAA record restricts which certificate authorities may issue TLS certificates for your domain. Use the builder below.";
 else if(/كيف|أستخدم|استخدم|\bhow\b|\buse\b/.test(s))local=lang==="ar"?"اكتب نطاقاً واضغط افحص، أو جرّب أزرار الأمثلة. راجع لوحة التحكم والنتائج وجدول السجلات، وصدّر JSON/CSV، واستخدم منشئ CAA أسفل الصفحة لتقييد إصدار الشهادات.":"Enter a domain and scan, or tap an example. Check the dashboard, findings and records table, export JSON/CSV, and use the CAA builder below to restrict certificate issuance.";

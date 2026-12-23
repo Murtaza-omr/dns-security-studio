@@ -1,6 +1,6 @@
 # استوديو أمن DNS الحي | DNS Security Studio
 
-**المبرمج مرتضى / Programmer Mortada**
+**المطور مرتضى / Developer Mortada**
 
 فحص حي حقيقي لأمن DNS لأي نطاق عبر DNS-over-HTTPS (Cloudflare): DNSSEC (DS/DNSKEY/AD)، سجل CAA، DANE/TLSA، سجلات HTTPS/SVCB، مرونة خوادم الأسماء، وIPv6 — درجة محسوبة من 100، لوحة تحكم ورسوم حية، كل السجلات المسترجعة، سجل فحوص على الجهاز، تصدير JSON/CSV، ومنشئ سجل CAA. دفاعي وتحليلي فقط، بلا بيانات وهمية.
 
@@ -27,4 +27,4 @@ https://murtaza-omr.github.io/dns-security-studio/
 - Phone: [+17633422732](tel:+17633422732)
 - Phone: [+447576061496](tel:+447576061496)
 
-المبرمج مرتضى / Programmer Mortada
+المطور مرتضى / Developer Mortada
